@@ -1,0 +1,6 @@
+## 2. Općeniti opis
+
+### 2.1. Perspektiva proizvoda
+
+Softversko rješenje je osmišljeno kao zamjena za postojeći sustav ( slanje upita u vezi problema preko mailing sustava ili preko usmenog kontakta ). Softversko rješenje je osmišljeno kao web aplikacija preko koje se predaju zahtjevi usmjereni na CIP, te se preko iste web aplikacije prati status obrade zahtjeva zajedno sa direktnim porukama koje su dostavljene na mail adresu korisnika. Softversko rješenje bi trebalo biti nadovezano na foi domene za web stranice te njihove web servere ( nastava.foi, elf.foi, itd. ).  Softversko rješenje bi se prema potrebi držalo kao zasebna web lokacija kojoj se pristupa direktno ili kao referencirana web lokacija na nekim domenama fakulteta. Time bi softversko rješenje ovisilo o FOI web serverima te FOI mailing sustavu. 
+Sustav bi zahtijevao resurse za svoje pohranjivanje na FOI serverima koji bi ga održavali kao jednu Foi domenu zajedno sa bazom podataka za arhiviranje zahtjeva, do jednog određenog razdoblja za svrhu arhive. Pošto je softversko rješenje osmišljeno kao web aplikacija, web server bi sadržavao cijelu aplikaciju te podatke dok bi joj korisnici onda pristupali preko njene povezane web domene.
