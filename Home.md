@@ -33,7 +33,7 @@ odbijen | Zahtjev je   odbijen.
 
 **Tablica 2 Opis statusa zahtjeva**
 
-## 1.3. Definicije, akronimi i skraćenice
+### 1.3. Definicije, akronimi i skraćenice
 
 **Alfa tester** – osoba koja testira program unutar organizacije/institucije/poduzeća gdje se razvija program i/ili osoba koja je dovedena na ograničeno testiranje unutar te organizacije.
 **Beta tester** – osoba koja testira program no nije povezana sa bilo kakvom organizacijom koja radi na projektu koji se testira. Testiranje unutar Beta faze može biti otvorenog (bilo tko) ili zatvorenog (odabrane osobe) tipa.
